@@ -1,0 +1,35 @@
+# 数据与中间产物（不公开）
+*.csv
+*.xlsx
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.pt
+*.pth
+*.h5
+data/
+results/
+output/
+embeddings/
+
+# 配置与密钥（绝不提交）
+config.yaml
+config.yml
+config.json
+*.env
+.env
+secrets*
+*token*
+*apikey*
+
+# Python 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db
